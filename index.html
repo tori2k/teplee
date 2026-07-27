@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;700;800;900&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Onest:wght@300;700;900&display=swap">
+  <style>
+    html { background: #111; }
+    body { margin: 0; padding: 0; background: #111; }
+    a { color: #ffccb1; text-decoration: none; }
+    a:hover { color: #ff7931; }
+    ::selection { background: #ff7931; color: #212121; }
+  </style>
+</helmet>
+<div style="width: 1440px; margin: 0 auto; position: relative; height: 9469px; overflow-x: clip; background: #212121; font-family: 'Golos Text', sans-serif; box-sizing: border-box;">
+
+  <img src="assets/warmer_fs.svg" alt="теплее от from scratch_" style="position: absolute; left: 0; top: 30px; width: 1440px; z-index: 2;">
+  <button aria-label="меню" onClick="{{ toggleMenu }}" style="position: absolute; left: 1363px; top: 7px; z-index: 83; display: flex; width: 57px; height: 57px; align-items: center; justify-content: center; border: 0; border-radius: 1000px; background: #ff7931; color: #fff; font-family: 'Golos Text', Arial, sans-serif; font-size: 23px; line-height: 1; cursor: pointer; transition: transform .18s ease;" style-hover="transform: scale(1.06);">{{ menuLabel }}</button>
+  <div style="{{ panelStyle }}">
+    <nav style="display: flex; flex-direction: column; gap: 8px;">
+      <a href="#portfolio" onClick="{{ closeMenu }}" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 500; line-height: 1.2;" style-hover="color: #212121; text-decoration: underline;">кейсы</a>
+      <a href="#team" onClick="{{ closeMenu }}" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 500; line-height: 1.2;" style-hover="color: #212121; text-decoration: underline;">о нас</a>
+      <a href="#services" onClick="{{ closeMenu }}" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 500; line-height: 1.2;" style-hover="color: #212121; text-decoration: underline;">услуги</a>
+      <a href="#contacts" onClick="{{ closeMenu }}" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 500; line-height: 1.2;" style-hover="color: #212121; text-decoration: underline;">контакты</a>
+    </nav>
+  </div>
+
+  <div data-screen-label="Hero" ref="{{ heroRef }}" style="position: absolute; inset: 0 0 auto 0; height: 923px; overflow: hidden;">
+    <div ref="{{ cloudRef }}" style="position: absolute; left: 0; top: 0; z-index: 1; pointer-events: none; width: 340px; height: 340px; border-radius: 9999px; opacity: 0; background: radial-gradient(circle, rgba(255,121,50,0.5) 0%, rgba(190,68,16,0.28) 38%, transparent 70%); filter: blur(50px); transition: opacity 0.5s ease; will-change: transform, opacity;"></div>
+    <div style="position: absolute; left: 20px; top: 390px; width: 1400px; height: 2px; background: #be4410; z-index: 2;"></div>
+    <div style="position: absolute; left: 20px; top: 549px; width: 1400px; height: 2px; background: #be4410; z-index: 2;"></div>
+    <div style="position: absolute; left: 20px; top: 709px; width: 1400px; height: 2px; background: #be4410; z-index: 2;"></div>
+    <span data-reveal style="position: absolute; left: 20px; top: 257px; z-index: 4; pointer-events: none; white-space: nowrap; font-family: 'Golos Text', Arial, sans-serif; font-size: 104px; font-weight: 400; line-height: 1; letter-spacing: -0.03em; color: #ffccb1;">добро пожаловать</span>
+    <span data-reveal style="position: absolute; left: 319px; top: 425px; z-index: 4; pointer-events: none; white-space: nowrap; font-family: 'Golos Text', Arial, sans-serif; font-size: 104px; font-weight: 400; line-height: 1; letter-spacing: -0.03em; color: #ffccb1;">в нашу <span style="color: #ff7931;">бренд-студию</span></span>
+    <span data-reveal style="position: absolute; left: 20px; top: 595px; z-index: 4; pointer-events: none; white-space: nowrap; font-family: 'Golos Text', Arial, sans-serif; font-size: 104px; font-weight: 400; line-height: 1; letter-spacing: -0.03em; color: #ffccb1;">полного</span>
+    <span data-reveal style="position: absolute; left: 880px; top: 595px; z-index: 4; pointer-events: none; white-space: nowrap; font-family: 'Golos Text', Arial, sans-serif; font-size: 104px; font-weight: 400; line-height: 1; letter-spacing: -0.03em; color: #ffccb1;">цикла</span>
+    <a href="kamitdinova.html" data-reveal data-reveal-mode="fade" aria-label="кейс Анастасии Камитдиновой" style="position: absolute; left: 1050px; top: 213px; width: 370px; height: 177px; z-index: 3; display: block; overflow: hidden; border-radius: 80px; background: #be4410;">
+      <img src="assets/bfs_nastya_k.gif" alt="" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) brightness(0.9) contrast(1.04); display: block;">
+      <span style="position: absolute; inset: 0; background: #c0461a; mix-blend-mode: multiply; opacity: 0.82; display: block;"></span>
+      <span style="position: absolute; inset: 0; z-index: 1; background: #ff7931; mix-blend-mode: lighten; opacity: 0.22; display: block;"></span>
+    </a>
+    <a href="butusov.html" data-reveal data-reveal-mode="fade" aria-label="кейс Butusov Studio" style="position: absolute; left: 20px; top: 390px; width: 261px; height: 159px; z-index: 3; display: block; overflow: hidden; border-radius: 80px; background: #be4410;">
+      <img src="assets/bfs_butusov.gif" alt="" style="width: 100%; height: 100%; object-fit: contain; object-position: center; filter: grayscale(1) brightness(0.9) contrast(1.04); display: block;">
+      <span style="position: absolute; inset: 0; background: #c0461a; mix-blend-mode: multiply; opacity: 0.82; display: block;"></span>
+      <span style="position: absolute; inset: 0; z-index: 1; background: #ff7931; mix-blend-mode: lighten; opacity: 0.22; display: block;"></span>
+    </a>
+    <a href="selfles.html" data-reveal data-reveal-mode="fade" aria-label="кейс selfles" style="position: absolute; left: 487px; top: 549px; width: 331px; height: 160px; z-index: 3; display: block; overflow: hidden; border-radius: 80px; background: #be4410;">
+      <img src="assets/bfs_selfles.gif" alt="" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) brightness(0.9) contrast(1.04); display: block;">
+      <span style="position: absolute; inset: 0; background: #c0461a; mix-blend-mode: multiply; opacity: 0.82; display: block;"></span>
+      <span style="position: absolute; inset: 0; z-index: 1; background: #ff7931; mix-blend-mode: lighten; opacity: 0.22; display: block;"></span>
+    </a>
+  </div>
+
+  <div id="about" data-screen-label="Манифест" style="position: absolute; left: 0; top: 923px; width: 1440px; height: 905px;">
+    <video src="assets/heatmap.mp4" autoPlay="{{ true }}" loop="{{ true }}" muted="{{ true }}" playsInline="{{ true }}" style="position: absolute; left: -4px; top: 154px; width: 1448px; height: 756px; object-fit: cover; mix-blend-mode: lighten;"></video>
+    <div style="position: absolute; left: -4px; top: 154px; width: 1448px; height: 348px; background: linear-gradient(to bottom, #212121, rgba(33,33,33,0));"></div>
+    <div style="position: absolute; left: -4px; top: 562px; width: 1448px; height: 348px; background: linear-gradient(to top, #212121, rgba(33,33,33,0));"></div>
+    <p data-reveal style="position: absolute; left: 632px; top: 0; margin: 0; white-space: nowrap; font-family: 'Golos Text', Arial, sans-serif; font-size: 35px; font-weight: 400; line-height: 1.2; color: #ffccb1; z-index: 2;">Мы  создаём  бренды  растущих  компаний.</p>
+    <div data-reveal style="position: absolute; left: 60px; top: 52px; width: 1319px; z-index: 2; font-family: 'Golos Text', Arial, sans-serif; font-size: 35px; font-weight: 400; line-height: 1.2; color: #ffccb1;">
+      <p style="margin: 0 0 12px;">Превращаем движение на ощупь в ясную стратегию.</p>
+      <p style="margin: 0;"><span style="font-weight: 700; color: #ff7931;">«теплее»</span> — значит вы нашли <span style="font-weight: 700;">верное направление</span> и приближаетесь к цели, словно в знакомой всем игре.</p>
+    </div>
+  </div>
+
+  <div id="portfolio" data-screen-label="Кейсы" style="position: absolute; left: 0; top: 1828px; width: 1440px; height: 2354px;">
+    <div data-reveal data-reveal-mode="fade" style="position: absolute; left: 50%; transform: translateX(-50%); top: 2px; z-index: 5; display: inline-flex; flex-direction: column; align-items: center; gap: 4px;">
+      <span style="font-family: 'Golos Text', Arial, sans-serif; font-size: 24px; font-weight: 400; line-height: 1.2; color: #ffccb1; white-space: nowrap;">наши</span>
+      <span style="font-family: 'Onest', Arial, sans-serif; font-size: 120px; font-weight: 800; line-height: 1; color: #5a5a5a; white-space: nowrap;">кейсы</span>
+    </div>
+
+    <div style="position: absolute; left: 0; top: 181px; width: 1440px;">
+    <div style="position: sticky; top: 70px; width: 1440px; height: 700px; overflow: hidden; background: #212121;">
+      <div style="position: absolute; left: 0; top: 0; width: 1440px; height: 798px; border-radius: 40px; background: #be4410;"></div>
+      <h2 data-reveal style="position: absolute; left: 86px; top: 193px; margin: 0; width: 597px; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 700; line-height: 1.2; color: #212121;">магазин для бренда постельного белья selfles</h2>
+      <p data-reveal style="position: absolute; left: 176px; top: 312px; margin: 0; width: 464px; font-family: 'Golos Text', Arial, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.2; color: #ff7931;">манифест любви к себе, упакованный в дерзкий образ героини бренда</p>
+      <a href="selfles.html" data-reveal style="position: absolute; left: 94px; top: 465px; display: inline-flex; height: 56px; align-items: center; justify-content: center; padding: 0 36px; border: 2px solid #212121; border-radius: 17px; box-sizing: border-box; font-family: 'Golos Text', Arial, sans-serif; font-size: 18px; font-weight: 600; color: #212121; transition: background-color .18s ease, color .18s ease;" style-hover="background: #212121; color: #ffccb1;">смотреть кейс</a>
+      <img data-reveal data-reveal-mode="fade" src="assets/case-selfles-frame.png" alt="магазин selfles" style="position: absolute; left: 743px; top: 93px; width: 570px; height: 521px; object-fit: cover; border-radius: 16px;">
+    </div>
+
+    <div style="position: sticky; top: 96px; width: 1440px; height: 700px; overflow: hidden; background: #be4410;">
+      <div style="position: absolute; left: 0; top: 0; width: 1440px; height: 798px; border-radius: 40px; background: #212121;"></div>
+      <h2 data-reveal style="position: absolute; left: 86px; top: 193px; margin: 0; width: 597px; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 700; line-height: 1.2; color: #ff7931;">фирменный стиль и сайт для психотерапевта</h2>
+      <p data-reveal style="position: absolute; left: 176px; top: 320px; margin: 0; width: 464px; font-family: 'Golos Text', Arial, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.2; color: #be4410;">как вызвать доверие через личные истории и интерактивные метафоры</p>
+      <a href="kamitdinova.html" data-reveal style="position: absolute; left: 94px; top: 465px; display: inline-flex; height: 56px; align-items: center; justify-content: center; padding: 0 36px; border: 2px solid #ff7931; border-radius: 17px; box-sizing: border-box; font-family: 'Golos Text', Arial, sans-serif; font-size: 18px; font-weight: 600; color: #ff7931; transition: background-color .18s ease, color .18s ease;" style-hover="background: #ff7931; color: #212121;">смотреть кейс</a>
+      <img data-reveal data-reveal-mode="fade" src="assets/case-psy-frame.png" alt="сайт психотерапевта" style="position: absolute; left: 747px; top: 57px; width: 570px; height: 586px; object-fit: cover; border-radius: 16px;">
+    </div>
+
+    <div style="position: sticky; top: 122px; width: 1440px; height: 700px; overflow: hidden; background: #212121; margin-top: 12px;">
+      <div style="position: absolute; left: 0; top: 0; width: 1440px; height: 798px; border-radius: 40px; background: #be4410;"></div>
+      <h2 data-reveal style="position: absolute; left: 86px; top: 193px; margin: 0; width: 597px; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 700; line-height: 1.2; color: #212121;">брендинг и сайт для агентства from scratch_</h2>
+      <p data-reveal style="position: absolute; left: 176px; top: 327px; margin: 0; width: 464px; font-family: 'Golos Text', Arial, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.2; color: #ff7931;">от мультяшного стиля к технологичному и бойкому видению инфополя</p>
+      <a href="fs.html" data-reveal style="position: absolute; left: 94px; top: 465px; display: inline-flex; height: 56px; align-items: center; justify-content: center; padding: 0 36px; border: 2px solid #212121; border-radius: 17px; box-sizing: border-box; font-family: 'Golos Text', Arial, sans-serif; font-size: 18px; font-weight: 600; color: #212121; transition: background-color .18s ease, color .18s ease;" style-hover="background: #212121; color: #be4410;">смотреть кейс</a>
+      <img data-reveal data-reveal-mode="fade" src="assets/case-fs-shot.png" alt="сайт агентства from scratch_" style="position: absolute; left: 743px; top: 95px; width: 570px; height: 509px; object-fit: cover; border-radius: 16px;">
+    </div>
+    </div>
+  </div>
+
+  <div data-screen-label="Галерея" style="position: absolute; left: 30px; top: 4182px; display: flex; flex-direction: column; gap: 19px;">
+    <div style="display: flex; gap: 20px; align-items: center;">
+      <img data-reveal src="assets/gal1.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+      <img data-reveal src="assets/gal2.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+      <a href="prplan.html" aria-label="кейс «пиараплан»" style="display: block; border-radius: 30px; overflow: hidden; transition: transform .3s cubic-bezier(0.22,1,0.36,1);" style-hover="transform: scale(1.03);"><img data-reveal src="assets/gal3.jpg" alt="сайт агентства «пиараплан»" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;"></a>
+      <img data-reveal src="assets/gal4.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+    </div>
+    <div style="display: flex; gap: 20px; align-items: center;">
+      <a href="butusov.html" aria-label="кейс butusov studio" style="display: block; border-radius: 30px; overflow: hidden; transition: transform .3s cubic-bezier(0.22,1,0.36,1);" style-hover="transform: scale(1.03);"><img data-reveal src="assets/gal5.jpg" alt="сайт butusov studio" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;"></a>
+      <img data-reveal src="assets/gal6.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+      <img data-reveal src="assets/gal7.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+      <img data-reveal src="assets/gal8.jpg" alt="" style="width: 331px; height: 333px; object-fit: cover; border-radius: 30px; display: block;">
+    </div>
+  </div>
+
+  <div data-screen-label="Этапы" ref="{{ stepsWrapRef }}" style="position: absolute; left: 0; top: 4965px; width: 1440px; height: 1938px;">
+    <div style="position: sticky; top: 0; width: 1440px; height: 938px;">
+    <span data-reveal style="position: absolute; left: 519px; top: 0; font-family: 'Onest', Arial, sans-serif; font-size: 96px; font-weight: 700; line-height: 1.2; color: #ff7931; white-space: nowrap;">этапы</span>
+    <span data-reveal style="position: absolute; left: 641px; top: 89px; font-family: 'Golos Text', Arial, sans-serif; font-size: 32px; font-weight: 400; letter-spacing: 3px; line-height: 1.2; color: #ffccb1; white-space: nowrap;">нашей работы</span>
+    <div style="position: absolute; left: 0; top: 170px; width: 1440px; overflow: hidden; box-sizing: border-box;">
+      <div ref="{{ stepsTrackRef }}" style="position: relative; display: flex; gap: 84px; padding: 8px 44px 24px; width: max-content; transition: transform 0.08s linear; will-change: transform;">
+        <div style="position: absolute; left: 0; right: 0; top: 300px; height: 6px; background: linear-gradient(90deg, #212121 0%, #be4410 15%, #ffccb1 50%, #be4410 85%, #212121 100%);"></div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>1.</span><span>консалтинг</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Погружаемся в бизнес, как в свой собственный. Пообщаемся с вами, чтобы оценить реальную позицию бренда на рынке, понять ваши цели, разработать план действий и предложить свои гипотезы.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">экспресс-анализ бренда и конкурентов до встречи, интервью с клиентом</div>
+        </div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start; margin-top: 330px;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>2.</span><span>брейншторм и&nbsp;планирование</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Мы проанализируем цели бизнеса после интервью и составим подробную дорожную карту. Вы будете знать, что происходит на каждом этапе и какие инструменты мы предлагаем.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">пришлём вам готовый файл с этапами работы</div>
+        </div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>3.</span><span>создание прототипа</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Наша команда разработает первый концепт, драфт или прототип. Сроки зависят от объёма задачи, но мы всегда стараемся работать оперативно. Наша команда достаточно небольшая, чтобы быть гибкой и быстрой.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">внутренняя работа</div>
+        </div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start; margin-top: 330px;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>4.</span><span>обсуждение и&nbsp;доработка</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Мы созвонимся для презентации первого результата, соберем комментарии, отработаем правки и доведем продукт до финала.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">онлайн-встреча с вами и внутренняя работа команды; при этом мы всегда на связи в общем чате, где обсуждаем вопросы и пожелания</div>
+        </div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>5.</span><span>выпуск в&nbsp;продакшен</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Финально согласовываем решение, готовим материалы к запуску и проверяем, чтобы всё работало.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">финальная презентация на созвоне или проверка онлайн — на ваше усмотрение</div>
+        </div>
+        <div data-reveal style="display: flex; width: 480px; flex: 0 0 480px; flex-direction: column; gap: 16px; scroll-snap-align: start; margin-top: 330px;">
+          <div style="display: flex; gap: 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.05; color: #ff7931; padding-left: 20px;"><span>6.</span><span>поддержка и сопровождение</span></div>
+          <p style="margin: 0; padding-left: 56px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #ffccb1;">Мы радеем за результат, поэтому после запуска остаемся рядом: смотрим, как решение работает, отвечаем на вопросы, помогаем адаптировать материалы и предлагаем следующие шаги.</p>
+          <div style="margin-left: 56px; width: fit-content; max-width: 343px; background: #ffccb1; border-radius: 8px; padding: 10px 12px; font-family: 'Golos Text', Arial, sans-serif; font-size: 16px; line-height: 1.3; color: #be4410;">файл с результатами через месяц, поддержка в чате, возможное долгосрочное сопровождение</div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div id="team" data-screen-label="Команда" style="position: absolute; left: 0; top: 6902px; width: 1440px; height: 560px;">
+    <span data-reveal style="position: absolute; left: 40px; top: 0; font-family: 'Onest', Arial, sans-serif; font-size: 96px; font-weight: 700; line-height: 1.2; color: #ff7931; white-space: nowrap;">а кто мы...</span>
+    <div data-reveal style="position: absolute; left: 440px; top: 108px; width: 561px; height: 413px; border-radius: 18px; background: #171717;">
+      <div onMouseEnter="{{ team1.enter }}" onMouseLeave="{{ team1.leave }}" style="position: absolute; left: 9px; top: 8px; width: 125px; height: 125px;">
+        <img src="assets/team1.jpg" alt="Никита, фаундер" style="{{ team1.imgStyle }}">
+        <div style="{{ team1.capStyle }}">Никита, фаундер</div>
+      </div>
+      <div onMouseEnter="{{ team2.enter }}" onMouseLeave="{{ team2.leave }}" style="position: absolute; left: 291px; top: 8px; width: 125px; height: 125px;">
+        <img src="assets/team3.jpg" alt="Маша, стратег и креатор" style="{{ team2.imgStyle }}">
+        <div style="{{ team2.capStyle }}">Маша, стратег и креатор</div>
+      </div>
+      <div onMouseEnter="{{ team3.enter }}" onMouseLeave="{{ team3.leave }}" style="position: absolute; left: 426px; top: 8px; width: 125px; height: 125px;">
+        <img src="assets/team4.jpg" alt="Вика, дизайнер" style="{{ team3.imgStyle }}">
+        <div style="{{ team3.capStyle }}">Вика, дизайнер</div>
+      </div>
+      <div onMouseEnter="{{ team4.enter }}" onMouseLeave="{{ team4.leave }}" style="position: absolute; left: 9px; top: 172px; width: 125px; height: 125px;">
+        <img src="assets/team2.jpg" alt="Аня, менеджер проектов" style="{{ team4.imgStyle }}">
+        <div style="{{ team4.capStyle }}">Аня, менеджер проектов</div>
+      </div>
+      <button type="button" onClick="{{ openValues }}" style="position: absolute; left: 50%; transform: translateX(-50%); top: 348px; display: flex; height: 56px; align-items: center; justify-content: center; padding: 0 36px; border: 1px solid #ff7931; border-radius: 16px; background: transparent; color: #ff7931; font-family: 'Golos Text', Arial, sans-serif; font-size: 18px; font-weight: 400; white-space: nowrap; cursor: pointer; transition: background-color .18s ease, color .18s ease;" style-hover="background: #ff7931; color: #171717;">узнать наши ценности</button>
+    </div>
+    <span data-reveal style="position: absolute; left: 731px; top: 342px; font-family: 'Onest', Arial, sans-serif; font-size: 96px; font-weight: 700; line-height: 1.2; color: #ff7931; white-space: nowrap;">такие вообще</span>
+  </div>
+
+  <div style="position: absolute; left: 0; top: 7882px; width: 1440px; height: 900px; border-radius: 40px; background: #212121; box-shadow: 5px 9px 25.8px 2px rgba(0,0,0,0.25); z-index: 1;"></div>
+
+  <div id="services" data-screen-label="Услуги" style="position: absolute; left: 0; top: 7540px; width: 1440px; z-index: 2;">
+    <span data-reveal style="position: absolute; left: 586px; top: 32px; font-family: 'Golos Text', Arial, sans-serif; font-size: 32px; font-weight: 400; letter-spacing: 3px; line-height: 1.2; color: #ffccb1; white-space: nowrap;">подробнее</span>
+    <span data-reveal style="position: absolute; left: 464px; top: 38px; font-family: 'Onest', Arial, sans-serif; font-size: 96px; font-weight: 700; line-height: 1.2; color: #ff7931; white-space: nowrap;">об услугах</span>
+    <div style="position: absolute; left: 40px; top: 210px; width: 1360px; display: flex; flex-direction: column; gap: 36px;">
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">01</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">Позиционирование</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Определяем, для кого продукт, чем и как именно он отличается от конкурентов. Формулируем уникальное торговое предложение и образ бренда</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">02</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">Платформа бренда</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Формируем основу бренда: аудитория, центральная концепция, ценности, характер и ключевые сообщения. Это база для дизайна, текстов, визуалов и всего маркетинга</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">03</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">нейминг</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Подбираем название под позиционирование и аудиторию</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">04</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">фирменный стиль коммуникаций (tov)</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Задаем единый стиль общения. Оформляем правила коммуникаций и примеры, чтобы все тексты и визуалы отражали характер, суть бренда</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">05</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">брендбук</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Разрабатываем визуальную систему бренда: логотип, цвета, типографику, графику и упаковываем в брендбук с правилами применения</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">06</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">Коммуникационная стратегия</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Определяем цель коммуникаций и какой образ бренда они должны формировать. Фиксируем ключевые каналы, темы, форматы и ограничения, собираем матрицу контента</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">07</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">Креативный продакшен</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Пишем тексты и создаем визуалы для сайта и других каналов бренда</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">08</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 1.2; color: #ff7931; text-transform: lowercase; flex-shrink: 0;">продюсирование</div>
+          <div style="width: 797px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Задаем визуальный стиль и контролируем качество дизайна, готовим мудборды и ТЗ для фотосессий</div>
+        </div>
+      </div>
+      <div data-reveal style="display: flex; flex-direction: column; gap: 16px; border-bottom: 1px solid #be4410; padding-bottom: 16px;">
+        <div style="display: flex; gap: 46px; align-items: flex-start;">
+          <div style="width: 50px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 40px; font-weight: 400; line-height: 1.2; color: #ffccb1; flex-shrink: 0;">09</div>
+          <div style="width: 424px; font-family: 'Golos Text', Arial, sans-serif; font-size: 36px; font-weight: 700; line-height: 1; color: #ffccb1; text-transform: lowercase; flex-shrink: 0;">Разработка лендингов и сайтов</div>
+          <div style="width: 782px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.2; color: #ffccb1;">Проектируем и создаем сайты под ключ: структура, дизайн, разработка, тексты и визуалы. От простых одностраничных до интернет-магазинов</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="contacts" data-screen-label="Футер" style="position: absolute; left: 0; top: 8691px; width: 1440px; height: 778px; background: #be4410; color: #212121;">
+    <div data-reveal style="position: absolute; left: 900px; top: 138px; width: 395px; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; line-height: 1.2; color: #212121;">
+      <p style="margin: 0; font-weight: 700; width: 304px;">Бренды создают для того, чтобы их продвигать.</p>
+      <p style="margin: 0; font-weight: 400;">И это мы тоже умеем.</p>
+    </div>
+    <a href="https://fromscratch.team/" data-reveal style="position: absolute; left: 1151px; top: 198px; display: inline-flex; height: 56px; align-items: center; justify-content: center; padding: 0 24px; border: 2px solid #212121; border-radius: 16px; box-sizing: border-box; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; font-weight: 500; text-transform: lowercase; color: #212121; transition: background-color .18s ease, color .18s ease;" style-hover="background: #212121; color: #ffccb1;">Подробности и кейсы</a>
+    <p data-reveal style="position: absolute; left: 440px; top: 335px; margin: 0; font-family: 'Onest', Arial, sans-serif; font-size: 48px; font-weight: 300; line-height: 0.98; color: #212121; text-transform: lowercase; white-space: nowrap;">Давайте познакомимся?</p>
+    <button type="button" onClick="{{ openForm }}" data-reveal style="position: absolute; left: 173px; top: 368px; border: 0; background: transparent; padding: 0; font-family: 'Onest', Arial, sans-serif; font-size: 128px; font-weight: 900; line-height: 0.98; color: #212121; text-transform: lowercase; text-decoration: underline; cursor: pointer; white-space: nowrap; transition: opacity .2s ease;" style-hover="opacity: 0.72;">связаться с нами</button>
+    <nav data-reveal style="position: absolute; left: 40px; top: 598px; display: flex; flex-direction: column; gap: 16px;">
+      <a href="#team" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; line-height: 1;" style-hover="color: #212121; text-decoration: underline; text-underline-offset: 3px;">о нас</a>
+      <a href="#portfolio" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; line-height: 1;" style-hover="color: #212121; text-decoration: underline; text-underline-offset: 3px;">кейсы</a>
+      <a href="#services" style="color: #212121; font-family: 'Golos Text', Arial, sans-serif; font-size: 20px; line-height: 1;" style-hover="color: #212121; text-decoration: underline; text-underline-offset: 3px;">услуги</a>
+    </nav>
+    <p style="position: absolute; left: 40px; top: 723px; margin: 0; font-family: 'Golos Text', Arial, sans-serif; font-size: 10px; line-height: 1; color: #212121;">ООО «ФРОМ СКРЭТЧ», 2026</p>
+    <p style="position: absolute; left: 40px; top: 740px; margin: 0; width: 302px; font-family: 'Golos Text', Arial, sans-serif; font-size: 9px; line-height: 1.2; color: #212121; opacity: 0.5;">frm.scrtch.team@gmail.com, +7 (993) 278 07 05</p>
+    <a href="https://fromscratch.team/" style="position: absolute; right: 47px; top: 723px; font-family: 'Golos Text', Arial, sans-serif; font-size: 10px; line-height: 1; color: #212121;" style-hover="color: #212121; text-decoration: underline;">сделано from scratch_</a>
+    <p style="position: absolute; right: 47px; top: 740px; margin: 0; width: 302px; text-align: right; font-family: 'Golos Text', Arial, sans-serif; font-size: 9px; line-height: 1.2; color: #212121; opacity: 0.5;">FROM SCRATCH — фирменное наименование ООО «Фром Скрэтч» на английском языке, внесённое в ЕГРЮЛ</p>
+  </div>
+
+  <sc-if value="{{ valuesOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeValues }}" style="position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; overflow-y: auto; background: rgba(0,0,0,0.72); padding: 24px;">
+      <div onClick="{{ stopClick }}" style="position: relative; width: min(100%, 620px); border: 1px solid rgba(255,255,255,0.1); border-radius: 30px; background: rgba(23,23,23,0.94); color: #fff; padding: 42px; font-family: 'Golos Text', Arial, sans-serif;">
+        <button type="button" onClick="{{ closeValues }}" aria-label="закрыть" style="position: absolute; top: 14px; right: 20px; border: 0; background: transparent; color: #ff7931; font-size: 34px; line-height: 1; cursor: pointer;">×</button>
+        <p style="margin: 0 0 18px; font-size: 18px; line-height: 1.35;">Верим, что внутри каждого бренда есть аутентичное, ни на что и ни на кого не похожее <span style="color: #ff7931; font-weight: 700;">начало</span>. Считаем своей целью помочь клиентам увидеть и показать аудитории эту суть, <span style="color: #ff7931; font-weight: 700;">сердце бизнеса</span>.</p>
+        <p style="margin: 0 0 18px; font-size: 18px; line-height: 1.35;">Знаем по себе, насколько трудно бывает доступно объяснить про себя что-то важное. Поэтому терпеливо докапываемся до истины: задаем вопросы, предлагаем интерпретации, показываем примеры.</p>
+        <p style="margin: 0; font-size: 18px; line-height: 1.35;">Относимся к рабочему процессу как к сотворчеству. Быстро прикипаем к бизнесу клиента — и по умолчанию начинаем относиться к нему как к своему, радеем за результат.</p>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ formOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeForm }}" style="position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; overflow-y: auto; background: rgba(0,0,0,0.72); padding: 24px;">
+      <div onClick="{{ stopClick }}" style="position: relative; width: min(100%, 620px); padding-top: 28px;">
+        <button type="button" onClick="{{ closeForm }}" aria-label="закрыть" style="position: absolute; z-index: 2; top: 0; right: 4px; border: 0; background: transparent; color: #ff7931; font-size: 34px; line-height: 1; cursor: pointer;">×</button>
+        <form id="warmerform" onSubmit="{{ submitForm }}" style="margin: 0 auto; width: 100%; max-width: 576px; border-radius: 24px; background: #171717; padding: 36px; color: #f4f1ee; box-sizing: border-box; font-family: 'Golos Text', Arial, sans-serif;">
+          <p style="margin: 0; font-family: 'Onest', Arial, sans-serif; font-size: 20px; font-weight: 700;">Оставьте заявку, чтобы мы связались с вами</p>
+          <div style="margin-top: 24px; display: flex; flex-direction: column; gap: 16px;">
+            <input required="{{ true }}" placeholder="Имя" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.15); background: #2a2a2a; color: #f4f1ee; padding: 12px 16px; outline: none; font-family: 'Golos Text', Arial, sans-serif; font-size: 15px;" style-focus="border-color: #ff7931;">
+            <input required="{{ true }}" placeholder="+7" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.15); background: #2a2a2a; color: #f4f1ee; padding: 12px 16px; outline: none; font-family: 'Golos Text', Arial, sans-serif; font-size: 15px;" style-focus="border-color: #ff7931;">
+            <div>
+              <p style="margin: 0 0 8px; font-size: 14px; color: #bdb8b2;">Какой способ связи предпочитаете?</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <sc-for list="{{ channels }}" as="c" hint-placeholder-count="4">
+                  <button type="button" onClick="{{ c.pick }}" style="{{ c.style }}">{{ c.label }}</button>
+                </sc-for>
+              </div>
+            </div>
+            <button type="submit" style="margin-top: 8px; border: 0; border-radius: 999px; background: #ff7931; padding: 16px 24px; font-family: 'Onest', Arial, sans-serif; font-weight: 700; font-size: 16px; color: #212121; cursor: pointer; transition: background .2s;" style-hover="background: #ff8c4f;">{{ submitLabel }}</button>
+            <p style="margin: 0; font-size: 12px; color: #8d8884;">Нажимая на кнопку, вы даёте согласие на обработку своих персональных данных в соответствии с <a href="privacy.html" style="color: #8d8884; text-decoration: underline;">Политикой обработки персональных данных</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menu: false, values: false, form: false, channel: 'Telegram', sent: false, hovered: -1 };
+  heroRef = React.createRef();
+  cloudRef = React.createRef();
+  stepsWrapRef = React.createRef();
+  stepsTrackRef = React.createRef();
+
+  componentDidMount() {
+    const hero = this.heroRef.current, cloud = this.cloudRef.current;
+    if (hero && cloud) {
+      let tx = 0, ty = 0, cx = 0, cy = 0, shown = false;
+      this._onMove = (e) => {
+        const r = hero.getBoundingClientRect();
+        tx = e.clientX - r.left; ty = e.clientY - r.top;
+        if (!shown) { cx = tx; cy = ty; shown = true; cloud.style.opacity = '1'; }
+      };
+      this._onLeave = () => { cloud.style.opacity = '0'; };
+      const tick = () => {
+        cx += (tx - cx) * 0.08; cy += (ty - cy) * 0.08;
+        cloud.style.transform = `translate(${cx}px, ${cy}px) translate(-50%, -50%)`;
+        this._raf = requestAnimationFrame(tick);
+      };
+      hero.addEventListener('mousemove', this._onMove);
+      hero.addEventListener('mouseleave', this._onLeave);
+      this._raf = requestAnimationFrame(tick);
+    }
+    this._recalc = () => {
+      const w = this.stepsWrapRef.current, t = this.stepsTrackRef.current;
+      if (!w || !t) return;
+      const rect = w.getBoundingClientRect();
+      const total = w.offsetHeight - 938; // scroll length while section is pinned
+      const progress = Math.min(1, Math.max(0, total > 0 ? -rect.top / total : 0));
+      const viewport = Math.min(window.innerWidth, 1440);
+      const maxX = Math.max(0, t.scrollWidth - viewport + 88);
+      t.style.transform = `translateX(${-progress * maxX}px)`;
+    };
+    this._recalc();
+    window.addEventListener('scroll', this._recalc, { passive: true });
+    window.addEventListener('resize', this._recalc);
+
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const els = Array.from(document.querySelectorAll('[data-reveal]'));
+      els.forEach(el => {
+        el.__rvBase = el.style.transform || '';
+        el.style.opacity = '0';
+        if (el.getAttribute('data-reveal-mode') !== 'fade') {
+          el.style.transform = (el.__rvBase + ' translateY(26px)').trim();
+        }
+      });
+      const show = (el, d) => {
+        el.style.transition = `opacity .6s cubic-bezier(0.22,1,0.36,1) ${d}ms, transform .6s cubic-bezier(0.22,1,0.36,1) ${d}ms`;
+        setTimeout(() => {
+          el.style.opacity = '1';
+          el.style.transform = el.__rvBase;
+          el.__rvDone = true;
+          if (this._revealObs) this._revealObs.unobserve(el);
+        }, 0);
+      };
+      this._revealObs = new IntersectionObserver((entries) => {
+        entries.filter(en => en.isIntersecting && !en.target.__rvDone).forEach((en, i) => show(en.target, i * 70));
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      els.forEach(el => this._revealObs.observe(el));
+      // страховка: принудительно раскрыть всё, что осталось скрытым (скрытая вкладка, печать, захват)
+      this._revealAll = (force) => {
+        els.forEach(el => {
+          if (el.__rvDone) return;
+          const r = el.getBoundingClientRect();
+          const inView = r.top < window.innerHeight && r.bottom > 0;
+          if (inView || document.hidden || force) {
+            el.style.transition = 'none';
+            el.style.opacity = '1';
+            el.style.transform = el.__rvBase;
+            el.__rvDone = true;
+            if (this._revealObs) this._revealObs.unobserve(el);
+          }
+        });
+      };
+      this._revealSafety = setInterval(() => this._revealAll(false), 2000);
+      this._onVis = () => this._revealAll(document.hidden);
+      this._onPrint = () => this._revealAll(true);
+      document.addEventListener('visibilitychange', this._onVis);
+      window.addEventListener('beforeprint', this._onPrint);
+    }
+  }
+
+  componentDidUpdate() {
+    document.body.style.overflow = (this.state.menu || this.state.values || this.state.form) ? 'hidden' : '';
+  }
+  componentWillUnmount() {
+    const hero = this.heroRef.current;
+    if (hero) { hero.removeEventListener('mousemove', this._onMove); hero.removeEventListener('mouseleave', this._onLeave); }
+    cancelAnimationFrame(this._raf);
+    window.removeEventListener('scroll', this._recalc);
+    window.removeEventListener('resize', this._recalc);
+    if (this._revealObs) this._revealObs.disconnect();
+    clearInterval(this._revealSafety);
+    document.removeEventListener('visibilitychange', this._onVis);
+    window.removeEventListener('beforeprint', this._onPrint);
+    document.body.style.overflow = '';
+  }
+
+  renderVals() {
+    const s = this.state;
+    const channels = ['Telegram', 'WhatsApp', 'E-mail', 'Звонок по телефону'].map(label => ({
+      label,
+      pick: () => this.setState({ channel: label }),
+      style: Object.assign({
+        borderRadius: '999px', padding: '8px 16px', fontFamily: "'Golos Text', Arial, sans-serif",
+        fontSize: '14px', cursor: 'pointer', transition: 'all .2s'
+      }, label === s.channel
+        ? { background: '#ff7931', color: '#212121', border: '1px solid #ff7931' }
+        : { background: 'transparent', color: '#cfc8c1', border: '1px solid rgba(255,255,255,0.15)' })
+    }));
+    const teamData = [
+      { img: 'assets/team1.jpg', cap: 'Никита, фаундер', x: 9, y: 8 },
+      { img: 'assets/team3.jpg', cap: 'Маша, стратег и креатор', x: 291, y: 8 },
+      { img: 'assets/team4.jpg', cap: 'Вика, дизайнер', x: 426, y: 8 },
+      { img: 'assets/team2.jpg', cap: 'Аня, менеджер проектов', x: 9, y: 172 }
+    ];
+    const team = teamData.map((m, i) => {
+      const active = s.hovered === i || (i === 0 && s.hovered === -1);
+      return {
+        img: m.img, cap: m.cap,
+        enter: () => this.setState({ hovered: i }),
+        leave: () => this.setState({ hovered: -1 }),
+        figStyle: { position: 'absolute', left: m.x + 'px', top: m.y + 'px', width: '125px', height: '125px' },
+        imgStyle: {
+          width: '100%', height: '100%', objectFit: 'cover', borderRadius: '11px', display: 'block',
+          transition: 'filter 0.25s ease',
+          filter: s.hovered === i ? 'none' : 'grayscale(1) contrast(1.05)'
+        },
+        capStyle: {
+          position: 'absolute', left: '56px', top: '76px', zIndex: 2,
+          background: '#be4410', border: '1px solid #be4410', borderRadius: '7px',
+          padding: '8px 16px 9px', fontFamily: "'Golos Text', Arial, sans-serif",
+          fontSize: '12px', fontWeight: 500, lineHeight: 1, color: '#ffccb1', whiteSpace: 'nowrap',
+          pointerEvents: 'none', transition: 'opacity 0.2s ease, transform 0.2s ease',
+          opacity: active ? 1 : 0,
+          transform: active ? 'translateY(0)' : 'translateY(6px)'
+        }
+      };
+    });
+    return {
+      heroRef: this.heroRef, cloudRef: this.cloudRef,
+      stepsWrapRef: this.stepsWrapRef, stepsTrackRef: this.stepsTrackRef,
+      team1: team[0], team2: team[1], team3: team[2], team4: team[3],
+      menuLabel: s.menu ? '×' : '☰',
+      toggleMenu: () => this.setState({ menu: !s.menu }),
+      closeMenu: () => this.setState({ menu: false }),
+      panelStyle: {
+        position: 'fixed', top: '24px', right: '20px', zIndex: 82, width: '338px', height: '396px',
+        padding: '78px 68px 46px', borderRadius: '20px', background: '#ff7931',
+        opacity: s.menu ? 1 : 0,
+        transform: s.menu ? 'scale(1)' : 'scale(0.22)',
+        transformOrigin: 'calc(100% - 32px) 32px',
+        transition: 'transform 0.55s cubic-bezier(.215,.61,.355,1), opacity 0.25s ease',
+        pointerEvents: s.menu ? 'auto' : 'none', boxSizing: 'border-box'
+      },
+      openValues: () => this.setState({ values: true }),
+      closeValues: () => this.setState({ values: false }),
+      valuesOpen: s.values,
+      openForm: () => this.setState({ form: true }),
+      closeForm: () => this.setState({ form: false, sent: false }),
+      formOpen: s.form,
+      stopClick: (e) => e.stopPropagation(),
+      channels,
+      submitForm: (e) => { e.preventDefault(); this.setState({ sent: true }); },
+      submitLabel: s.sent ? 'Отправлено ✓' : 'отправить'
+    };
+  }
+}
+</script>
+</body>
+</html>
